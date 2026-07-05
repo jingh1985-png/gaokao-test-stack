@@ -1,0 +1,11 @@
+{
+  "name": "gaokao-english-diagnostic-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-sqlite server.mjs",
+    "start": "node --experimental-sqlite server.mjs",
+    "check": "node --experimental-sqlite --check server.mjs"
+  }
+}

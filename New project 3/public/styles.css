@@ -1,0 +1,280 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --line: #d9dee7;
+  --text: #1f2937;
+  --muted: #667085;
+  --brand: #2563eb;
+  --brand-dark: #1d4ed8;
+  --ok: #15803d;
+  --warn: #b45309;
+  --danger: #b42318;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  font-size: 14px;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+button {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button.primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+button.primary:hover { background: var(--brand-dark); }
+button.danger { color: var(--danger); }
+input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #fff;
+}
+textarea { min-height: 86px; resize: vertical; }
+label { display: grid; gap: 5px; color: var(--muted); }
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.login-panel {
+  width: min(420px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 12px 32px rgba(16, 24, 40, 0.08);
+}
+.login-panel h1 { margin: 0 0 6px; font-size: 24px; }
+.login-panel p { margin: 0 0 22px; color: var(--muted); }
+.shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+.sidebar {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 18px 14px;
+}
+.brand {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  padding: 8px 10px 18px;
+}
+.nav { display: grid; gap: 4px; }
+.nav button {
+  color: #d1d5db;
+  background: transparent;
+  border-color: transparent;
+  text-align: left;
+}
+.nav button.active, .nav button:hover {
+  background: #243145;
+  color: #fff;
+}
+.main { padding: 22px; overflow: auto; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.topbar h1 { margin: 0; font-size: 24px; }
+.topbar p { margin: 5px 0 0; color: var(--muted); }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.panel h2 { margin: 0 0 14px; font-size: 17px; }
+.grid { display: grid; gap: 12px; }
+.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.student-weakness-list {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.student-weakness-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+}
+.student-weakness-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.student-weakness-head h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.student-weakness-head p {
+  margin: 5px 0 0;
+  color: var(--muted);
+}
+.add-weakness-btn {
+  white-space: nowrap;
+}
+.homework-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.homework-list ol {
+  margin: 8px 0 0;
+  padding-left: 22px;
+  line-height: 1.8;
+}
+.stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.stat {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+}
+.stat strong { display: block; font-size: 26px; margin-top: 4px; }
+.table-wrap { overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; min-width: 780px; background: #fff; }
+.matrix-table {
+  margin-bottom: 16px;
+}
+.matrix-table table {
+  min-width: 1180px;
+}
+.matrix-table td {
+  line-height: 1.65;
+}
+.blueprint-note p {
+  margin: 0;
+  line-height: 1.8;
+}
+th, td {
+  border-bottom: 1px solid var(--line);
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f9fafb; color: #475467; font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.tag {
+  display: inline-flex;
+  border: 1px solid #c7d2fe;
+  color: #3730a3;
+  background: #eef2ff;
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin: 2px 4px 2px 0;
+}
+.tag-library {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.tag-topic {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+}
+.tag-topic h2 {
+  margin: 0 0 12px;
+  font-size: 17px;
+}
+.tag-group {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.tag-group strong {
+  color: #344054;
+}
+.tag-button {
+  border-color: #c7d2fe;
+  color: #3730a3;
+  background: #eef2ff;
+  padding: 5px 9px;
+  margin: 2px 4px 2px 0;
+}
+.tag-button.parent-tag {
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+  background: #eff6ff;
+  font-weight: 600;
+}
+.tag-picker {
+  grid-column: span 3;
+  margin: 0;
+}
+.copy-box {
+  border: 1px solid var(--line);
+  background: #f9fafb;
+  border-radius: 6px;
+  padding: 12px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+.muted { color: var(--muted); }
+.ok { color: var(--ok); }
+.warn { color: var(--warn); }
+.danger-text { color: var(--danger); }
+.hidden { display: none; }
+.print-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #fff;
+}
+.print-page header {
+  border-bottom: 2px solid #111827;
+  margin-bottom: 20px;
+}
+.print-question {
+  break-inside: avoid;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.material { white-space: pre-wrap; line-height: 1.7; }
+@media (max-width: 900px) {
+  .shell { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cols-2, .cols-3, .cols-4, .stat-grid, .tag-library { grid-template-columns: 1fr; }
+  .student-weakness-head, .homework-list { display: grid; }
+  .tag-picker { grid-column: span 1; }
+}
+@media print {
+  body { background: #fff; }
+  button { display: none; }
+  .print-page { padding: 0; }
+}
